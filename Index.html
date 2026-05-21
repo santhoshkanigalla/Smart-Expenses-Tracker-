@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Smart Expense Tracker Dashboard</h1>
+
+        <!-- SUMMARY CARDS -->
+        <div class="summary">
+
+            <div class="card">
+                <h2>Total Expense</h2>
+                <p id="totalExpense">₹0</p>
+            </div>
+
+            <div class="card">
+                <h2>Total Transactions</h2>
+                <p id="totalTransactions">0</p>
+            </div>
+
+            <div class="card">
+                <h2>Highest Expense</h2>
+                <p id="highestExpense">₹0</p>
+            </div>
+
+        </div>
+
+
+
+        <!-- ADD EXPENSE FORM -->
+        <div class="form-section">
+
+            <input 
+            type="text" 
+            id="title" 
+            placeholder="Enter Expense Title">
+            <input
+            type="search"
+            placeholder="search here">
+
+            <input 
+            type="number" 
+            id="amount" 
+            placeholder="Enter Amount">
+
+            <select id="category">
+
+                <option value="Food">Food</option>
+
+                <option value="Travel">Travel</option>
+
+                <option value="Shopping">Shopping</option>
+
+                <option value="Bills">Bills</option>
+
+                <option value="Entertainment">Entertainment</option>
+
+            </select>
+
+            <button id="addBtn">
+                Add Expense
+            </button>
+
+        </div>
+
+
+
+        <!-- FILTER -->
+        <div class="filter-section">
+
+            <h3>Filter By Category</h3>
+
+            <select id="filterCategory">
+
+                <option value="All">All</option>
+
+                <option value="Food">Food</option>
+
+                <option value="Travel">Travel</option>
+
+                <option value="Shopping">Shopping</option>
+
+                <option value="Bills">Bills</option>
+
+                <option value="Entertainment">Entertainment</option>
+
+            </select>
+
+        </div>
+
+
+
+        <!-- TABLE -->
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Title</th>
+
+                    <th>Category</th>
+
+                    <th>Amount</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="expenseTable">
+
+                <!-- JavaScript Data Here -->
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

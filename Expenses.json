@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Pizza",
+    "category": "Food",
+    "amount": 250
+  },
+  {
+    "id": 2,
+    "title": "Burger",
+    "category": "Food",
+    "amount": 180
+  },
+  {
+    "id": 3,
+    "title": "Bus Ticket",
+    "category": "Travel",
+    "amount": 60
+  },
+  {
+    "id": 4,
+    "title": "Movie",
+    "category": "Entertainment",
+    "amount": 500
+  },
+  {
+    "id": 5,
+    "title": "Electricity Bill",
+    "category": "Bills",
+    "amount": 1500
+  },
+  {
+    "id": 6,
+    "title": "Shoes",
+    "category": "Shopping",
+    "amount": 2200
+  },
+  {
+    "id": 7,
+    "title": "Petrol",
+    "category": "Travel",
+    "amount": 1000
+  },
+  {
+    "id": 8,
+    "title": "Groceries",
+    "category": "Food",
+    "amount": 800
+  }
+]
